@@ -1,6 +1,14 @@
 ## Analyseren:
+Voor de userstory die ik heb gekozen moet ik zorgen dat de klant niet steeds zijn gegevens hoeft te herhalen. Ik ga hiervoor zorgen door een inlog systeem te maken, hierdoor kunnen de gegevens van klanten gekopeld worden aan hun account. Ik ga hiermee beginnen door een inlog pagina te maken. Op die pagina komen inlog formulieren, een wachtwoord vergeten knop/link en een registreer pagina. Omdat ik zelf nog niet zo veel weet van de back-end en hoe ik dat zou moeten koppelen met de front-end ga ik wachten tot de sprint waarin we dat behandelen, dus er komt nog geen database aan te hangen. 
 
 ## Ontwerpen: 
+Ik heb een wireflow gemaakt waarin ik mijn nieuwe inlog en registreer pagina's geschetst heb. Ook heb ik daarin laten zien wat er gebeurt als je ergens op klikt, en hoe ik wil dat mijn site gebruikt wordt.
+
+login wireflow:
+![wireflow 1](https://user-images.githubusercontent.com/112855711/206145679-558f5f27-f272-4354-906b-9831c71bc424.jpg)
+
+registreren wireflow:
+![wireflow 2](https://user-images.githubusercontent.com/112855711/206145826-c8dbfc50-3f4d-473d-b195-6e9dc0247f19.jpg)
 
 ## Bouwen: 
 
