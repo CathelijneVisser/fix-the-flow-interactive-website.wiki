@@ -17,4 +17,4 @@ Ik heb bij het bouwen eerst een login scherm gemaakt die van boven naar beneden 
 Ik heb mijn site live gezet via github.
 
 ## Testen: 
-Ik heb eerst een desgin-code review gedaan, daar was mijn feedback om niet alleen een icoontje te laten zien als mijn link maar ook een label of alleen een label. Dit heb ik toen aangepast, en bij de user-test ging dat goed, daar kwam uit dat het een goed idee was om iets van een berichtje te maken om te laten zien dat je bent ingelogd. Dit moet ik nog doen want ik wist niet goed hoe ik een berichtje aan een ingevult formulier moest koppelen en de hele database moet er eerst nog aan.
+Ik heb eerst een desgin-code review gedaan, daar was mijn feedback om niet alleen een icoontje te laten zien als mijn link maar ook een label of alleen een label. Dit heb ik toen aangepast, en bij de user-test ging dat goed, daar kwam uit dat het een goed idee was om iets van een berichtje te maken om te laten zien dat je bent ingelogd. Dit moet ik nog doen want ik moest eerst nog mijn registratie deel bouwen waardoor ik er nog geen tijd voor heb gehad.
