@@ -10,8 +10,10 @@ login wireflow:
 registreren wireflow:
 ![wireflow 2](https://user-images.githubusercontent.com/112855711/206145826-c8dbfc50-3f4d-473d-b195-6e9dc0247f19.jpg)
 
-## Bouwen: 
+## Bouwen:
+Ik heb bij het bouwen eerst een login scherm gemaakt die van boven naar beneden kwam, maar toen wist ik niet waar ik mijn registratie formulier moest laten. Dus toen heb ik besloten om je voor de login naar een nieuwe pagina te sturen waar het registreerformulier dan van boven naar beneden komt.
 
 ## Integreren: 
+Ik heb mijn site live gezet via github.
 
 ## Testen: 
